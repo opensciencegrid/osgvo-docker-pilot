@@ -4,8 +4,6 @@ on:
   push:
   pull_request:
   repository_dispatch:
-    types:
-      - dispatch-build
   workflow_dispatch:
 
 jobs:
